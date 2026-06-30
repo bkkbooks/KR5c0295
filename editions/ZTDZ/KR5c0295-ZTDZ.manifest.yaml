@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0295/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0295/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈砂大丹祕訣
+  date: '2015-08-29 00:55:40.834651'
+  source:
+    repository: kanripo
+    path: KR5c0295
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0295_000-ZTDZ.yaml, hash: 'sha256:8cb2bd590da3442204a68e800f663f98f804122b92a7acbf3588ce24c349bcc2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0295_000-ZTDZ.markers.yaml, hash: 'sha256:3d4d5779d96fad8885b9ba87b11bda1e31a3211dfa8bbaae0e7230ec35b52a6c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0295_SJB_000-190044b
+    span:
+    - body
+    - 0
+    - 6036
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:bf6dac0a21caa4ff9b1142461a8e30ecdf62982a049160f64a82bb75a9453e52
